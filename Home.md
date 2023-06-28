@@ -15,7 +15,7 @@ This is the up to date status of Fxtec Pro1x features & problems, as explained i
 |Category|Problem|Description|General/HW/etc|Stock Android|LineageOS|DivestOS|Ubuntu Touch|Sailfish OS|Other platforms|Community references|External references|
 |-|-|-|-|-|-|-|-|-|-|-|-|
 |**Fingerprint scanner**|Touching FP reloads Chrome browser|||exists|exists?|exists?||
-||FP error|Can't setup FP||Works fine|Works fine|Problem||
+||FP error|Can't setup FP|Problem only on DivestOS|Works fine|Works fine|Problem||
 
 
 # Features
