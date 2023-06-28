@@ -8,7 +8,7 @@ This is the up to date status of Fxtec Pro1x features & problems, as explained i
 
 |Category|Problem|Description|General/HW/etc|Stock Android|LineageOS|DivestOS|Ubuntu Touch|Sailfish OS|Other platforms|Community references|External references|
 |-|-|-|-|-|-|-|-|-|-|-|-|
-|**Audio**|No sound (music & calls)|While having a call and while listening to music don't hear anything on the phone speaker nor headphone. Our microphone works during phone call|Perhaps related to Bluetooth - noticed when having BT headphones|Notorious on stock Android, incl. 2.1.7 beta|If this happens, then rarely|same as Lineage||
+|**Audio**|No sound (music & calls)|While having a call and while listening to music don't hear anything on the phone speaker nor headphone. Our microphone works during phone call|Perhaps related to Bluetooth - noticed when having BT headphones|Notorious on stock Android, incl. 2.1.7 beta|If this does happen on LOS, then rarely|same as Lineage||
 
 ### Hardware and misc
 
